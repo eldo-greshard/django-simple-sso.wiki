@@ -32,9 +32,9 @@ from simple_sso.sso_server.server import Server
 test_server = Server()
 
 urlpatterns += [
-    ...
+    ...,
     path('server/', include(test_server.get_urls())),
-    ...
+    ...,
 ]
 ...
 ```
@@ -55,9 +55,9 @@ from simple_sso.sso_client.client import Client
 test_client = Client(settings.SSO_SERVER, settings.SSO_PUBLIC_KEY, settings.SSO_PRIVATE_KEY)
 
 urlpatterns += [
-    ...
+    ...,
     path('client/', include(test_client.get_urls())),
-    ...
+    ...,
 ]
 ...
 ```
