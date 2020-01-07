@@ -46,6 +46,8 @@ SSO_PRIVATE_KEY = 'Your Private Key'
 SSO_PUBLIC_KEY = 'Your Public Key'
 SSO_SERVER = 'SSO SERVER URL' # ex: http://example.com/server/ depends on path defined on server
 SSO_SSO_AUTH_VIEW_NAME = 'login'
+SSO_HOME_REDIRECT = '/'
+SSO_DASHBOARD_REDIRECT = 'dashboard'
 ```  
 Add client url path to **urls.py**
 ```
