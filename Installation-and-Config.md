@@ -15,6 +15,10 @@ INSTALLED_APPS = [
     'simple_sso.sso_server',  
 ]
 ```
+add django-simple-sso config to django settings file
+```
+SSO_SSO_AUTH_VIEW_NAME = 'login'
+```
 Migrate database,  
 `$ python manage.py migrate`  
 Start a python shell to configure sso **private_key**, **server_key** and **consumer_name**  
@@ -45,7 +49,6 @@ Add django-simple-sso config on django **settings.py**
 SSO_PRIVATE_KEY = 'Your Private Key'
 SSO_PUBLIC_KEY = 'Your Public Key'
 SSO_SERVER = 'SSO SERVER URL' # ex: http://example.com/server/ depends on path defined on server
-SSO_SSO_AUTH_VIEW_NAME = 'login'
 SSO_HOME_REDIRECT = '/'
 SSO_DASHBOARD_REDIRECT = 'dashboard'
 ```  
