@@ -17,7 +17,7 @@ INSTALLED_APPS = [
 ```
 add django-simple-sso config to django settings file
 ```
-SSO_SSO_AUTH_VIEW_NAME = 'login'
+SSO_AUTH_VIEW_NAME = 'login'
 ```
 Migrate database,  
 `$ python manage.py migrate`  
