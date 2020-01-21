@@ -24,7 +24,7 @@ Migrate database,
 Start a python shell to configure sso **private_key**, **server_key** and **consumer_name**  
 `$ python manage.py shell`
 ```
->>> from from simple_sso.sso_server.models import Token, Consumer
+>>> from simple_sso.sso_server.models import Token, Consumer
 >>> Consumer.objects.create(public_key='your_application_public_key',private_key='your_application_private_key', name='your_application_name')
 ```  
 Add simple sso url to project main **url.py**  
